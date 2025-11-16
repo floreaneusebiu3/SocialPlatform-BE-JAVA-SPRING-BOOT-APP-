@@ -1,0 +1,14 @@
+HELP.md
+social_platform_be/mvnw
+social_platform_be/.mvn/wrapper/maven-wrapper.jar
+social_platform_be/.mvn/wrapper/maven-wrapper.properties
+social_platform_be/mvnw.cmd
+social_platform_be/target
+
+**/application-local.yml
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
